@@ -1,0 +1,140 @@
+{
+  "trained_at_utc": "2026-12-15T02:57:26+00:00",
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "total_training_seconds": 80.4,
+  "email_model": {
+    "selected_model": "Logistic Regression",
+    "thresholds": {
+      "safe_below": 0.35,
+      "phishing_at_or_above": 0.65
+    },
+    "dataset": {
+      "rows_after_dedup": 33863,
+      "by_source": {
+        "email_enron": 28772,
+        "sms_uci": 5091
+      },
+      "label_balance": {
+        "legitimate": 18965,
+        "malicious": 14898
+      },
+      "split": {
+        "train": 20317,
+        "validation": 6773,
+        "test": 6773
+      }
+    },
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 0.9,
+      "max_features": 20000,
+      "vocabulary_size": 20000
+    },
+    "test_metrics": {
+      "accuracy": 0.976819725380186,
+      "precision": 0.9741350352704065,
+      "recall": 0.9731543624161074,
+      "f1": 0.9736444519053215,
+      "confusion_matrix": [
+        [
+          3716,
+          77
+        ],
+        [
+          80,
+          2900
+        ]
+      ],
+      "roc_auc": 0.9965489235734494
+    }
+  },
+  "url_model": {
+    "selected_model": "Random Forest",
+    "thresholds": {
+      "safe_below": 0.53,
+      "phishing_at_or_above": 0.86
+    },
+    "dataset": {
+      "rows": 67673,
+      "by_source": {
+        "benign_deep_links": 35378,
+        "phishtank_2008_2020": 14825,
+        "top_domain_roots": 12000,
+        "benign_truncated": 3750,
+        "citizenlab_test_list": 1720
+      },
+      "label_balance": {
+        "legitimate": 52848,
+        "phishing": 14825
+      },
+      "unique_registered_domains": 19594,
+      "split": {
+        "train_plus_validation_cv": 54796,
+        "test": 12877
+      },
+      "split_method": "GroupShuffleSplit (80/20) by registered domain for the test set; 5-fold GroupKFold CV inside the 80%"
+    },
+    "features_used": [
+      "url_length",
+      "domain_length",
+      "path_length",
+      "query_length",
+      "n_dots",
+      "n_subdomains",
+      "n_hyphens",
+      "n_underscores",
+      "n_digits",
+      "digit_ratio",
+      "n_special_chars",
+      "has_at",
+      "has_ip",
+      "has_port",
+      "is_shortener",
+      "n_suspicious_keywords",
+      "risky_tld",
+      "path_depth",
+      "has_double_slash_path",
+      "has_punycode",
+      "domain_entropy",
+      "n_encoded_chars",
+      "brand_in_subdomain_or_path",
+      "n_params",
+      "longest_token",
+      "domain_digit_count",
+      "domain_hyphens",
+      "tld_length",
+      "domain_rank_bucket"
+    ],
+    "test_metrics": {
+      "accuracy": 0.9844684320882193,
+      "precision": 0.9501091362644216,
+      "recall": 0.9870424360220279,
+      "f1": 0.9682237051159834,
+      "confusion_matrix": [
+        [
+          9630,
+          160
+        ],
+        [
+          40,
+          3047
+        ]
+      ],
+      "roc_auc": 0.9985123287118243
+    }
+  },
+  "dataset_files_sha256_16": {
+    "emails/enron_spam_data.csv": "009c86359b5bd6ec",
+    "messages/sms.tsv": "7d039a24a6083ed9",
+    "urls/benign_list.csv": "07cd35b469ad2c1c",
+    "urls/citizenlab_global.csv": "4b67c3eee175b8b2",
+    "urls/phishtank_online_valid.csv": "6a9cb453f9ff880c",
+    "urls/top_domains.txt": "f20cbd5f1b4d9751"
+  },
+  "three_class_strategy": "Both datasets are binary. A binary classifier gives P(malicious). SAFE if P < t_low, PHISHING if P >= t_high, otherwise SUSPICIOUS. t_low/t_high are chosen on the validation set so that auto-SAFE negative predictive value and PHISHING precision are each >= 0.99 where achievable. This is NOT a natively trained 3-class model."
+}

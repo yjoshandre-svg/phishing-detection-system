@@ -1,0 +1,251 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_rule": "highest validation F1 at probability threshold 0.5",
+  "validation": {
+    "Logistic Regression": {
+      "accuracy": 0.9796249815443674,
+      "precision": 0.9803921568627451,
+      "recall": 0.9731543624161074,
+      "f1": 0.9767598518019536,
+      "confusion_matrix": [
+        [
+          3735,
+          58
+        ],
+        [
+          80,
+          2900
+        ]
+      ],
+      "roc_auc": 0.997164725908022
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9574782223534622,
+      "precision": 0.9367293964957819,
+      "recall": 0.9687919463087248,
+      "f1": 0.9524909270867701,
+      "confusion_matrix": [
+        [
+          3598,
+          195
+        ],
+        [
+          93,
+          2887
+        ]
+      ],
+      "roc_auc": 0.9944631757193134
+    },
+    "Random Forest": {
+      "accuracy": 0.9688468920714602,
+      "precision": 0.9802289281997919,
+      "recall": 0.9483221476510068,
+      "f1": 0.9640115981579396,
+      "confusion_matrix": [
+        [
+          3736,
+          57
+        ],
+        [
+          154,
+          2826
+        ]
+      ],
+      "roc_auc": 0.9951642198539519
+    }
+  },
+  "test": {
+    "Logistic Regression": {
+      "accuracy": 0.976819725380186,
+      "precision": 0.9741350352704065,
+      "recall": 0.9731543624161074,
+      "f1": 0.9736444519053215,
+      "confusion_matrix": [
+        [
+          3716,
+          77
+        ],
+        [
+          80,
+          2900
+        ]
+      ],
+      "roc_auc": 0.9965489235734494
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9579211575372804,
+      "precision": 0.9353796445880452,
+      "recall": 0.9714765100671141,
+      "f1": 0.9530864197530864,
+      "confusion_matrix": [
+        [
+          3593,
+          200
+        ],
+        [
+          85,
+          2895
+        ]
+      ],
+      "roc_auc": 0.9948461224049246
+    },
+    "Random Forest": {
+      "accuracy": 0.9715045031743689,
+      "precision": 0.9836862200624783,
+      "recall": 0.951006711409396,
+      "f1": 0.9670704657908207,
+      "confusion_matrix": [
+        [
+          3746,
+          47
+        ],
+        [
+          146,
+          2834
+        ]
+      ],
+      "roc_auc": 0.9952910872553998
+    }
+  },
+  "train_seconds": {
+    "Logistic Regression": 0.1,
+    "Multinomial Naive Bayes": 0.0,
+    "Random Forest": 32.6
+  },
+  "test_classification_report": "               precision    recall  f1-score   support\n\n   legitimate     0.9789    0.9797    0.9793      3793\nspam/phishing     0.9741    0.9732    0.9736      2980\n\n     accuracy                         0.9768      6773\n    macro avg     0.9765    0.9764    0.9765      6773\n weighted avg     0.9768    0.9768    0.9768      6773\n",
+  "three_tier": {
+    "thresholds": {
+      "safe_below": 0.35,
+      "phishing_at_or_above": 0.65
+    },
+    "SAFE": {
+      "count": 3711,
+      "share": 0.5479108223829913,
+      "actual_malicious_rate": 0.01401239558070601
+    },
+    "SUSPICIOUS": {
+      "count": 177,
+      "share": 0.026133175845267975,
+      "actual_malicious_rate": 0.4858757062146893
+    },
+    "PHISHING": {
+      "count": 2885,
+      "share": 0.42595600177174076,
+      "actual_malicious_rate": 0.9850953206239168
+    }
+  },
+  "per_source_test": {
+    "email_enron": {
+      "accuracy": 0.9807124239791486,
+      "precision": 0.9855225988700564,
+      "recall": 0.9755330304089479,
+      "f1": 0.9805023713332163,
+      "confusion_matrix": [
+        [
+          2853,
+          41
+        ],
+        [
+          70,
+          2791
+        ]
+      ],
+      "roc_auc": 0.9976337404076026,
+      "n_test": 5755
+    },
+    "sms_uci": {
+      "accuracy": 0.9548133595284872,
+      "precision": 0.7517241379310344,
+      "recall": 0.9159663865546218,
+      "f1": 0.8257575757575758,
+      "confusion_matrix": [
+        [
+          863,
+          36
+        ],
+        [
+          10,
+          109
+        ]
+      ],
+      "roc_auc": 0.9808657612099344,
+      "n_test": 1018
+    }
+  },
+  "thresholds": {
+    "safe_below": 0.35,
+    "phishing_at_or_above": 0.65
+  },
+  "dataset": {
+    "rows_after_dedup": 33863,
+    "by_source": {
+      "email_enron": 28772,
+      "sms_uci": 5091
+    },
+    "label_balance": {
+      "legitimate": 18965,
+      "malicious": 14898
+    },
+    "split": {
+      "train": 20317,
+      "validation": 6773,
+      "test": 6773
+    }
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 0.9,
+    "max_features": 20000,
+    "vocabulary_size": 20000
+  },
+  "top_terms": {
+    "legitimate": [
+      "enron",
+      "vince",
+      "enron com",
+      "thanks",
+      "louise",
+      "gas",
+      "attached",
+      "houston",
+      "ok",
+      "energy",
+      "questions",
+      "power",
+      "doc",
+      "will",
+      "ect",
+      "lol",
+      "daren",
+      "kaminski",
+      "numtoken pm",
+      "numtoken am"
+    ],
+    "malicious": [
+      "http",
+      "software",
+      "numtoken",
+      "your",
+      "re",
+      "remove",
+      "goodbye",
+      "hello",
+      "sex",
+      "to longnumtoken",
+      "viagra",
+      "here",
+      "info",
+      "phonetoken",
+      "low",
+      "re numtoken",
+      "moneytoken",
+      "our",
+      "cheap",
+      "online"
+    ]
+  }
+}

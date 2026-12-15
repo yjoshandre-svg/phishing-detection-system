@@ -1,0 +1,316 @@
+{
+  "selected_model": "Random Forest",
+  "selection_rule": "highest 5-fold GroupKFold (out-of-fold) F1 at probability threshold 0.5",
+  "validation": {
+    "Logistic Regression": {
+      "accuracy": 0.9164355062413315,
+      "precision": 0.7458278964356844,
+      "recall": 0.9252002044641335,
+      "f1": 0.8258869158523138,
+      "confusion_matrix": [
+        [
+          39357,
+          3701
+        ],
+        [
+          878,
+          10860
+        ]
+      ],
+      "roc_auc": 0.9678760121953214
+    },
+    "Gaussian Naive Bayes": {
+      "accuracy": 0.8688225417913716,
+      "precision": 0.8814553990610329,
+      "recall": 0.44786164593627537,
+      "f1": 0.5939441870975031,
+      "confusion_matrix": [
+        [
+          42351,
+          707
+        ],
+        [
+          6481,
+          5257
+        ]
+      ],
+      "roc_auc": 0.9489525973600091
+    },
+    "Random Forest": {
+      "accuracy": 0.9620775239068545,
+      "precision": 0.8677478300593878,
+      "recall": 0.9709490543533822,
+      "f1": 0.9164522354454808,
+      "confusion_matrix": [
+        [
+          41321,
+          1737
+        ],
+        [
+          341,
+          11397
+        ]
+      ],
+      "roc_auc": 0.995553193174769
+    }
+  },
+  "validation_note": "5-fold grouped cross-validation (out-of-fold) on the 80% train+validation portion",
+  "test": {
+    "Logistic Regression": {
+      "accuracy": 0.9658305505940825,
+      "precision": 0.88732806555458,
+      "recall": 0.9821833495302883,
+      "f1": 0.932349323493235,
+      "confusion_matrix": [
+        [
+          9405,
+          385
+        ],
+        [
+          55,
+          3032
+        ]
+      ],
+      "roc_auc": 0.9918246572912932
+    },
+    "Gaussian Naive Bayes": {
+      "accuracy": 0.8563329968160286,
+      "precision": 0.9193220338983051,
+      "recall": 0.4392614188532556,
+      "f1": 0.5944761069706269,
+      "confusion_matrix": [
+        [
+          9671,
+          119
+        ],
+        [
+          1731,
+          1356
+        ]
+      ],
+      "roc_auc": 0.9512343436328761
+    },
+    "Random Forest": {
+      "accuracy": 0.9844684320882193,
+      "precision": 0.9501091362644216,
+      "recall": 0.9870424360220279,
+      "f1": 0.9682237051159834,
+      "confusion_matrix": [
+        [
+          9630,
+          160
+        ],
+        [
+          40,
+          3047
+        ]
+      ],
+      "roc_auc": 0.9985123287118243
+    }
+  },
+  "train_seconds": {
+    "Logistic Regression": 1.0,
+    "Gaussian Naive Bayes": 0.2,
+    "Random Forest": 19.2
+  },
+  "test_classification_report": "              precision    recall  f1-score   support\n\n  legitimate     0.9959    0.9837    0.9897      9790\n    phishing     0.9501    0.9870    0.9682      3087\n\n    accuracy                         0.9845     12877\n   macro avg     0.9730    0.9853    0.9790     12877\nweighted avg     0.9849    0.9845    0.9846     12877\n",
+  "three_tier": {
+    "thresholds": {
+      "safe_below": 0.53,
+      "phishing_at_or_above": 0.86
+    },
+    "SAFE": {
+      "count": 9704,
+      "share": 0.7535916750795992,
+      "actual_malicious_rate": 0.00443116240725474
+    },
+    "SUSPICIOUS": {
+      "count": 331,
+      "share": 0.025704744893997048,
+      "actual_malicious_rate": 0.6737160120845922
+    },
+    "PHISHING": {
+      "count": 2842,
+      "share": 0.22070358002640367,
+      "actual_malicious_rate": 0.9926108374384236
+    }
+  },
+  "thresholds": {
+    "safe_below": 0.53,
+    "phishing_at_or_above": 0.86
+  },
+  "per_source_test": {
+    "benign_deep_links": {
+      "n_test": 6313,
+      "predicted_phishing_rate": 0.008236971329003643
+    },
+    "top_domain_roots": {
+      "n_test": 2400,
+      "predicted_phishing_rate": 0.004583333333333333
+    },
+    "citizenlab_test_list": {
+      "n_test": 338,
+      "predicted_phishing_rate": 0.2781065088757396
+    },
+    "benign_truncated": {
+      "n_test": 739,
+      "predicted_phishing_rate": 0.0040595399188092015
+    },
+    "phishtank_2008_2020": {
+      "n_test": 3087,
+      "predicted_phishing_rate": 0.9870424360220279
+    }
+  },
+  "length_bucket_test": {
+    "0-40": {
+      "n_test": 4313,
+      "n_legit": 3292,
+      "n_phishing": 1021,
+      "specificity": 0.9717496962332929,
+      "recall": 0.9618021547502449
+    },
+    "40-80": {
+      "n_test": 2028,
+      "n_legit": 1105,
+      "n_phishing": 923,
+      "specificity": 0.9846153846153847,
+      "recall": 1.0
+    },
+    "80-120": {
+      "n_test": 4972,
+      "n_legit": 4589,
+      "n_phishing": 383,
+      "specificity": 0.9891043800392242,
+      "recall": 1.0
+    },
+    "120-inf": {
+      "n_test": 1564,
+      "n_legit": 804,
+      "n_phishing": 760,
+      "specificity": 1.0,
+      "recall": 0.9986842105263158
+    }
+  },
+  "https_ablation": {
+    "random_forest_without_reputation_feature_test": {
+      "accuracy": 0.9385726489089073,
+      "precision": 0.835672514619883,
+      "recall": 0.9258179462261095,
+      "f1": 0.8784386045796834,
+      "confusion_matrix": [
+        [
+          9228,
+          562
+        ],
+        [
+          229,
+          2858
+        ]
+      ],
+      "roc_auc": 0.9824070958214504
+    },
+    "random_forest_with_https_feature_test": {
+      "accuracy": 0.9867981672749864,
+      "precision": 0.9570667502350361,
+      "recall": 0.989310009718173,
+      "f1": 0.9729213125199108,
+      "confusion_matrix": [
+        [
+          9653,
+          137
+        ],
+        [
+          33,
+          3054
+        ]
+      ],
+      "roc_auc": 0.9987164533598837
+    },
+    "https_share": {
+      "legitimate": 0.18159627611262488,
+      "phishing": 0.4560539629005059
+    }
+  },
+  "feature_importance_rf": {
+    "domain_rank_bucket": 0.3850614243207717,
+    "domain_length": 0.08932886062530747,
+    "url_length": 0.07857329991995975,
+    "path_length": 0.07698757258651677,
+    "n_hyphens": 0.0617482370245719,
+    "domain_entropy": 0.05415090471463321,
+    "n_subdomains": 0.042059840545107294,
+    "path_depth": 0.033416826821269695,
+    "longest_token": 0.03293641897806586,
+    "n_dots": 0.023116767395154825,
+    "n_suspicious_keywords": 0.02074156212720181,
+    "n_special_chars": 0.01829980379562279,
+    "n_digits": 0.014667744124346117,
+    "digit_ratio": 0.011852138834655473,
+    "n_params": 0.008787306949132406,
+    "tld_length": 0.007951304528031396,
+    "query_length": 0.007444060042819723,
+    "n_encoded_chars": 0.006962867635725015,
+    "domain_hyphens": 0.006463631976266011,
+    "is_shortener": 0.0045563413590062225,
+    "n_underscores": 0.004505840549065261,
+    "domain_digit_count": 0.004104674783246356,
+    "brand_in_subdomain_or_path": 0.002606392332718019,
+    "risky_tld": 0.002209914070744725,
+    "has_at": 0.0010295028453091962,
+    "has_ip": 0.00030200947755202386,
+    "has_double_slash_path": 0.00012621965477104685,
+    "has_punycode": 8.531982427937994e-06,
+    "has_port": 5.417525554120544e-19
+  },
+  "features_used": [
+    "url_length",
+    "domain_length",
+    "path_length",
+    "query_length",
+    "n_dots",
+    "n_subdomains",
+    "n_hyphens",
+    "n_underscores",
+    "n_digits",
+    "digit_ratio",
+    "n_special_chars",
+    "has_at",
+    "has_ip",
+    "has_port",
+    "is_shortener",
+    "n_suspicious_keywords",
+    "risky_tld",
+    "path_depth",
+    "has_double_slash_path",
+    "has_punycode",
+    "domain_entropy",
+    "n_encoded_chars",
+    "brand_in_subdomain_or_path",
+    "n_params",
+    "longest_token",
+    "domain_digit_count",
+    "domain_hyphens",
+    "tld_length",
+    "domain_rank_bucket"
+  ],
+  "dataset": {
+    "rows": 67673,
+    "by_source": {
+      "benign_deep_links": 35378,
+      "phishtank_2008_2020": 14825,
+      "top_domain_roots": 12000,
+      "benign_truncated": 3750,
+      "citizenlab_test_list": 1720
+    },
+    "label_balance": {
+      "legitimate": 52848,
+      "phishing": 14825
+    },
+    "unique_registered_domains": 19594,
+    "split": {
+      "train_plus_validation_cv": 54796,
+      "test": 12877
+    },
+    "split_method": "GroupShuffleSplit (80/20) by registered domain for the test set; 5-fold GroupKFold CV inside the 80%"
+  }
+}

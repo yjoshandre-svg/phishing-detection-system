@@ -1,0 +1,157 @@
+[
+  {
+    "check": "app launches, dashboard visible",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "empty-state shown with no history",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "email analysis shows PHISHING",
+    "pass": true,
+    "detail": "PHISHING"
+  },
+  {
+    "check": "result section present: Risk level",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "result section present: ML malicious probability",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "result section present: Indicators",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "result section present: Recommendations",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "result section present: Potential consequences",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "result section present: Explanation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "email analysis shows SAFE",
+    "pass": true,
+    "detail": "SAFE"
+  },
+  {
+    "check": "email analysis shows SUSPICIOUS",
+    "pass": true,
+    "detail": "SUSPICIOUS"
+  },
+  {
+    "check": "URL analysis shows PHISHING for brand-impersonation URL",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "URL page states static analysis / never opened",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "invalid URL shows an error",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "dashboard populated (recent history table)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "history lists 5 records",
+    "pass": true,
+    "detail": "Showing 5 of 5 records"
+  },
+  {
+    "check": "history content is redacted (no query string / full path)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "model evaluation shows selected model, classification report, confusion-matrix reading, 3-class mapping",
+    "pass": true,
+    "detail": "imgs=4"
+  },
+  {
+    "check": "classification report has precision/recall/f1 columns",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "threat analysis shows latest report",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "history cleared via UI",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "dashboard returns to empty state after clear",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Dashboard'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Email / Message Detection'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'URL Detection'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Detection History'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Model Evaluation'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Threat Analysis'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'Security Recommendations'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no traceback on 'About the Project'",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "no uncaught browser JS errors",
+    "pass": true,
+    "detail": "[]"
+  }
+]

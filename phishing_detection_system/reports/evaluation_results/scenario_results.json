@@ -1,0 +1,102 @@
+[
+  {
+    "id": "E1",
+    "name": "Legitimate email",
+    "input": "Hi Sarah, attached are the minutes from Tuesday's project meeting. Let me know if I missed anything. The next sync is Thursday at 2pm in room 4B. Thanks, Mark",
+    "expected": "SAFE",
+    "ml_label": "SAFE",
+    "final": "SAFE",
+    "p": 0.0003491984705870519,
+    "pass": true
+  },
+  {
+    "id": "E2",
+    "name": "Phishing email requesting credentials",
+    "input": "Dear customer, your PayPal account has been suspended due to unusual activity. Please verify your password and login credentials immediately by clicking here: http://paypal-secure-login.example-verify.top/signin or your account will be closed.",
+    "expected": "PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.6897540551028282,
+    "pass": true
+  },
+  {
+    "id": "E3",
+    "name": "Suspicious message with urgent language",
+    "input": "URGENT: Your bank account will be locked within 24 hours. Act now to avoid penalties!",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "SUSPICIOUS",
+    "final": "SUSPICIOUS",
+    "p": 0.6126937828297296,
+    "pass": true
+  },
+  {
+    "id": "E4",
+    "name": "Message with suspicious shortened URL",
+    "input": "Package pending. Confirm your delivery details here: http://bit.ly/3xYzAbC",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.9424741756676299,
+    "pass": true
+  },
+  {
+    "id": "E5",
+    "name": "Legitimate SMS",
+    "input": "Hey, are we still meeting at 6 for dinner? I'll be at the mall by 5:30.",
+    "expected": "SAFE",
+    "ml_label": "SAFE",
+    "final": "SAFE",
+    "p": 0.0445232152527207,
+    "pass": true
+  },
+  {
+    "id": "U1",
+    "name": "Legitimate URL",
+    "input": "https://www.python.org/downloads/",
+    "expected": "SAFE",
+    "ml_label": "SAFE",
+    "final": "SAFE",
+    "p": 0.23121507152194373,
+    "pass": true
+  },
+  {
+    "id": "U2",
+    "name": "Suspicious URL",
+    "input": "http://secure-update-account.xyz/login",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.997322377466266,
+    "pass": true
+  },
+  {
+    "id": "U3",
+    "name": "URL with suspicious keywords",
+    "input": "http://example-bank.com/account/verify/password/login.php",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.9998651709046019,
+    "pass": true
+  },
+  {
+    "id": "U4",
+    "name": "URL using an IP address",
+    "input": "http://192.168.10.5/login/verify",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.9907501689773592,
+    "pass": true
+  },
+  {
+    "id": "U5",
+    "name": "Known phishing URL (PhishTank #6556011, held-out split)",
+    "input": "http://playarprint.com/chase/home.php?public/enroll/identifyuser-aspx-lob=rbglogon=mtc5mdk4mjg2mq==mtc5mdk4mjg2mq==&amp;amp",
+    "expected": "SUSPICIOUS or PHISHING",
+    "ml_label": "PHISHING",
+    "final": "PHISHING",
+    "p": 0.9155118823826027,
+    "pass": true
+  }
+]
